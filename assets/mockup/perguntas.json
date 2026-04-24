@@ -1,0 +1,112 @@
+[
+    {
+        "id": 1,
+        "pergunta": "Qual é a principal característica dos animais vertebrados?",
+        "respostas": [
+            "Possuem exoesqueleto",
+            "Possuem coluna vertebral",
+            "Não possuem tecidos",
+            "Vivem apenas na água"
+        ],
+        "correta": 2
+    },
+    {
+        "id": 2,
+        "pergunta": "Os animais invertebrados são caracterizados por:",
+        "respostas": [
+            "Possuírem coluna vertebral",
+            "Possuírem crânio desenvolvido",
+            "Não possuírem coluna vertebral",
+            "Serem todos microscópicos"
+        ],
+        "correta": 3
+    },
+    {
+        "id": 3,
+        "pergunta": "Qual dos grupos abaixo é formado apenas por vertebrados?",
+        "respostas": [
+            "Insetos, moluscos e anelídeos",
+            "Peixes, anfíbios e répteis",
+            "Artrópodes, equinodermos e cnidários",
+            "Poríferos, platelmintos e nematelmintos"
+        ],
+        "correta": 2
+    },
+    {
+        "id": 4,
+        "pergunta": "Qual dos animais abaixo é um invertebrado?",
+        "respostas": [
+            "Cachorro",
+            "Peixe",
+            "Borboleta",
+            "Sapo"
+        ],
+        "correta": 3
+    },
+    {
+        "id": 5,
+        "pergunta": "Os artrópodes pertencem a qual grupo?",
+        "respostas": [
+            "Vertebrados",
+            "Invertebrados",
+            "Mamíferos",
+            "Anfíbios"
+        ],
+        "correta": 2
+    },
+    {
+        "id": 6,
+        "pergunta": "Qual destes é um exemplo de vertebrado mamífero?",
+        "respostas": [
+            "Água-viva",
+            "Minhoca",
+            "Gato",
+            "Caracol"
+        ],
+        "correta": 3
+    },
+    {
+        "id": 7,
+        "pergunta": "Qual grupo de invertebrados possui corpo mole e geralmente concha?",
+        "respostas": [
+            "Artrópodes",
+            "Moluscos",
+            "Equinodermos",
+            "Cnidários"
+        ],
+        "correta": 2
+    },
+    {
+        "id": 8,
+        "pergunta": "Qual destes animais pertence ao grupo dos anfíbios?",
+        "respostas": [
+            "Cobra",
+            "Sapo",
+            "Águia",
+            "Tubarão"
+        ],
+        "correta": 2
+    },
+    {
+        "id": 9,
+        "pergunta": "Os equinodermos são animais exclusivamente:",
+        "respostas": [
+            "Terrestres",
+            "Aéreos",
+            "Marinhos",
+            "De água doce"
+        ],
+        "correta": 3
+    },
+    {
+        "id": 10,
+        "pergunta": "Qual destes grupos pertence aos vertebrados?",
+        "respostas": [
+            "Cnidários",
+            "Anelídeos",
+            "Répteis",
+            "Moluscos"
+        ],
+        "correta": 3
+    }
+]
